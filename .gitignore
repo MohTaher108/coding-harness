@@ -11,10 +11,10 @@
 __pycache__/
 *.pyc
 
-# Claude artifacts
+# Claude: local settings and session files (temporary, local only)
+.claude/settings.local.json
 spec/
-knowledge-base/
-tasks/
+tmp/
 
 # Worktrees
 worktrees/
