@@ -1,0 +1,23 @@
+# OS, IDE, python, and temp files
+**/.DS_Store
+*.log
+*.pid
+.idea/
+.vscode/
+.runs/
+.session/
+.playwright-mcp/
+.env
+__pycache__/
+*.pyc
+
+# Claude artifacts
+spec/
+knowledge-base/
+tasks/
+
+# Worktrees
+worktrees/
+
+# Repositories
+financial-tracker/
